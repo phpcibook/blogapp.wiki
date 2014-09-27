@@ -11,3 +11,13 @@ Usersプラグインのバージョンアップで互換性の無い修正が入
 正
 
 	composer require 'cakedc/users:2.1.0'
+
+#### P-121 Chef Solo との組み合わせによる自動プロビジョニング
+
+誤
+
+	$ gem install bunlder
+
+正
+
+	$ gem install bundler
